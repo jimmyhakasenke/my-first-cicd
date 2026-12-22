@@ -15,7 +15,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Check website file
-        run: test -f missing.html
+        run: test -f index.html
 
       - name: Show success message
-        run: echo "My first CI pipeline passed!"
+        run: echo "Hello world!"
